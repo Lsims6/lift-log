@@ -6,6 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="liftlog-min-native" content="2">
 <title>Lift Log</title>
+<script>try{if(localStorage.getItem("ll.compact")==="true")document.documentElement.classList.add("compact")}catch(e){}   // Settings › Display, set before drawing so the page doesn't jump</script>
 <script>if(window.__LIFTLOG_TABBAR__)document.documentElement.classList.add("native-tabs")   // the app shows Apple's tab bar instead of the page's</script>
 <style>
 @font-face{font-family:"Archivo";src:url(fonts/archivo-latin-400-normal.woff2) format("woff2");font-weight:400}
@@ -157,6 +158,13 @@ h1{font-family:var(--display);font-weight:700;font-size:30px;letter-spacing:.01e
 .xlab{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;font-weight:600;color:var(--muted)}
 .xlab textarea{display:block;margin-top:3px;text-transform:none;letter-spacing:normal;font-weight:400}
 .xadd{display:flex;flex-wrap:wrap;gap:4px 16px}
+.xfold{cursor:pointer}
+.xfold .chev{font-style:normal;display:inline-block;width:12px;transition:transform .15s}
+.xfold.open .chev{transform:rotate(90deg)}
+.hfold{cursor:pointer}
+.hfold::before{content:"ⓘ ";color:var(--accent)}
+.hfold:not(.open){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.xfold:not(.open) .xbody{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lnote{font-size:12.5px;color:var(--muted);font-style:italic;white-space:pre-wrap;padding:0 0 4px}
 .lockpill{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:2px 7px;border-radius:999px;border:1px solid var(--done);color:var(--done);font-family:var(--body);vertical-align:2px;margin-left:6px}
 .addset{border-style:solid;font-size:13px;font-family:var(--body)}
@@ -414,6 +422,30 @@ header>div:first-child:not(:has(.status.off)){display:none}
 .calbar .band{background:var(--warn)}
 .calbar .fill.up{background:var(--warn)} .calbar .fill.down{background:var(--done)}
 .mbar .val.up b,.calsub.up{color:var(--warn)} .mbar .val.down b,.calsub.down{color:var(--done)}
+/* Overview: the same card at the top of both Progress tabs */
+.ov .ovrow{display:flex;flex-direction:column;gap:4px;font-variant-numeric:tabular-nums}
+.ov .ovtop{display:flex;justify-content:space-between;gap:10px;font-size:13px}
+.ov .ovtop .lab{font-weight:600;color:var(--muted);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ov .ovtop .val{color:var(--muted);white-space:nowrap}
+.ov .ovtop .val b{font-size:15px;color:var(--ink)}
+.ov .ovtop .val.up b{color:var(--warn)} .ov .ovtop .val.down b{color:var(--done)}
+.ov .calbar{height:8px}
+.ov .calbar .fill.full{background:var(--accent)}
+.ov h3.sub{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;margin:4px 0 0}
+.ovdays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.ovdays button{font:inherit;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:7px 2px 6px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
+.ovdays button[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.ovdays span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.ovdays b{font-family:var(--display);font-size:18px;font-weight:700;line-height:1.1}
+.ovdays .dots{display:flex;gap:4px;margin-top:2px}
+.ovdays i{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--line);box-sizing:border-box}
+.ovdays i.w.on{background:var(--accent);border-color:var(--accent)}
+.ovdays i.w.miss{border-color:var(--muted)}
+.ovdays i.w.rest{opacity:.35}
+.ovdays i.c.in{background:var(--warn);border-color:var(--warn)}
+.ovdays i.c.over{background:var(--done);border-color:var(--done)}
+.ovdays i.c.under{background:var(--muted);border-color:var(--muted)}
+.ov .tiles .tile .v{font-size:26px}
 /* Workout tab: one card open, the rest slim rows */
 .card{scroll-margin-top:calc(env(safe-area-inset-top,0px) + 84px)}
 .card.slim{padding:0}
@@ -466,6 +498,69 @@ header>div:first-child:not(:has(.status.off)){display:none}
 .spark .pt{position:absolute;display:block;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--warn);pointer-events:none}
 /* controls inside a card get a faint fill, so it isn't outlined boxes inside outlined boxes */
 .stepper,.reps{background:#100e1c;border-color:transparent}
+/* Compact view (Settings › Display): tighter spacing, smaller type and three tiles a row so more fits on screen.
+   Buttons you tap mid-set stay at least 40px so they're still easy to hit at the gym. */
+.compact body{font-size:13.5px;padding-top:calc(env(safe-area-inset-top,0px) + 6px)}
+.compact .wrap,.compact section.wrap{gap:7px!important}
+.compact .panel,.compact .card,.compact .hcard{padding:7px 9px;gap:5px;border-radius:8px}
+.compact .list,.compact .hist,.compact .tlist{gap:5px}
+.compact .tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.compact .tile{padding:5px 7px;border-radius:8px}
+.compact .tile .v,.compact .ov .tiles .tile .v{font-size:20px}
+.compact .tile .v small{font-size:12px!important}
+.compact .tile .k{font-size:9px;letter-spacing:.04em}
+.compact .tile .s{font-size:10px;line-height:1.25}
+.compact .facts{gap:5px}
+.compact .facts b{font-size:16px}
+.compact .facts span{font-size:9.5px}
+.compact .sec{font-size:17px}
+.compact .dayhead h2{font-size:17px}
+.compact .dayhead small{font-size:12px}
+.compact .datebar input{padding:5px 8px}
+.compact .daybar{gap:3px}
+.compact .daybar button{padding:4px 1px 3px}
+.compact .daybar b{font-size:15px}
+.compact .daybar span{font-size:9px}
+.compact .daybar i{font-size:8.5px}
+.compact .ovdays{gap:3px}
+.compact .ovdays button{padding:3px 1px}
+.compact .ovdays b{font-size:14px}
+.compact .ovdays span{font-size:8.5px}
+.compact .ov .ovtop{font-size:11.5px}
+.compact .ov .ovtop .val b{font-size:13px}
+.compact .ov .calbar{height:5px}
+.compact .ov h3.sub{margin:2px 0 0;font-size:10px}
+.compact .panel h3{font-size:13px}
+.compact .note{font-size:11.5px;line-height:1.3}
+.compact .cat{font-size:9.5px;margin-bottom:1px}
+.compact .name{font-size:14px}
+.compact .target{font-size:14px}
+.compact .last,.compact .goal{font-size:12px}
+.compact .goal{padding:5px 8px}
+.compact .stepper button{height:40px;width:34px;font-size:20px}
+.compact .stepper input{height:40px;font-size:20px}
+.compact .set,.compact .reps,.compact .chk{height:40px}
+.compact .chk{width:40px}
+.compact .shead,.compact .srow{grid-template-columns:20px auto 10px 44px 40px;gap:5px}
+.compact .srows{gap:4px}
+.compact .slimbtn{min-height:42px;padding:5px 9px}
+.compact .slimbtn b{font-size:13.5px}
+.compact .slimbtn small,.compact .slimbtn .smeta{font-size:11.5px}
+.compact .xperm,.compact .xprev{font-size:11.5px}
+.compact .xnote{min-height:40px;padding:6px 8px}
+.compact .calbig{font-size:30px}
+.compact .mbars{gap:6px}
+.compact .bw{padding:5px 9px}
+.compact .bw .lbl b{font-size:14px}
+.compact .bw .lbl span{font-size:11.5px}
+.compact .chips button{padding:3px 8px;font-size:11.5px}
+.compact .tabs button{padding:4px 8px;font-size:12.5px}
+.compact .gear{width:38px;height:38px}
+.compact .btn{padding:6px 10px;font-size:13.5px}
+.compact .seg button{height:34px}
+.compact .plist li{padding:4px 0;font-size:12.5px}
+.compact .empty{padding:12px 8px}
+.compact .chart{margin:-2px 0}
 </style>
 </head>
 <body>
@@ -548,6 +643,7 @@ header>div:first-child:not(:has(.status.off)){display:none}
   </section>
 
   <section id="foodStatsView" class="wrap" style="gap:12px" hidden>
+    <div class="panel ov" id="ovF"></div>
     <div id="fsEmpty" class="empty" hidden>Your food progress shows up here once you log something on the Today tab.</div>
     <div id="fsBody" class="wrap" style="gap:12px">
       <div class="tiles" id="fTiles"></div>
@@ -563,7 +659,7 @@ header>div:first-child:not(:has(.status.off)){display:none}
       <div class="panel excard">
         <div class="exhead"><b>Macros</b><small id="macSub"></small></div>
         <div class="sparks" id="macSparks"></div>
-        <div class="note">Big number is your average for days with that macro logged; bars are each day's total (or a week's average on longer ranges). The shaded band is your target.</div>
+        <div class="note hfold">Big number is your average for days with that macro logged; bars are each day's total (or a week's average on longer ranges). The shaded band is your target.</div>
       </div>
       <div class="panel">
         <h3>By meal <span class="note">(average a day)</span></h3>
@@ -610,6 +706,11 @@ header>div:first-child:not(:has(.status.off)){display:none}
 
   <section id="settingsView" class="wrap" style="gap:12px" hidden>
     <h2 class="sec" style="margin:0">Settings</h2>
+    <div class="panel" id="dSet">
+      <h3>Display</h3>
+      <div class="seg" id="dLayout" role="group" aria-label="Layout"><button data-v="std">Standard</button><button data-v="compact">Compact</button></div>
+      <div class="note">Compact tightens spacing and text across the whole app so more fits on the screen.</div>
+    </div>
     <div class="panel" id="pSet">
       <h3>Workout plan</h3>
       <div id="pSum"></div>
@@ -691,6 +792,7 @@ header>div:first-child:not(:has(.status.off)){display:none}
   </section>
 
   <section id="statsView" class="wrap" style="gap:12px" hidden>
+    <div class="panel ov" id="ovW"></div>
     <div class="panel" id="bwPanel">
       <div class="bwhead"><h3>Body weight</h3>
         <div class="chips" id="bwRange" role="group" aria-label="Body weight range">
@@ -698,7 +800,7 @@ header>div:first-child:not(:has(.status.off)){display:none}
         </div></div>
       <div class="chart" id="bwChart"></div>
       <div class="facts" id="bwFacts"></div>
-      <div class="note">Dots are weigh-ins. The grey dashed line is your 7-day average, which evens out day-to-day water swings; the green one is your goal (set it in Settings).</div>
+      <div class="note hfold">Dots are weigh-ins. The grey dashed line is your 7-day average, which evens out day-to-day water swings; the green one is your goal (set it in Settings).</div>
     </div>
     <div id="statsEmpty" class="empty" hidden>Your progress shows up here after your first logged workout. Tap a few sets on the Today tab to start.</div>
     <div id="statsBody" class="wrap" style="gap:12px">
@@ -1167,13 +1269,18 @@ function notesHTML(id,name,day,L,spot){
   const editP=noteOpen===pk, showD=day||noteOpen===dk, locked=spot!=="c-lunch"&&cur.locked;   // the lunch card stays open after a workout is locked
   const adds=(perm||editP?"":add(pk,"Permanent note"))+(showD?"":add(dk,`Note for ${when}`));
   return (editP?box(pk,"perm",perm,"Permanent note","Seat settings, grip, cues to remember…")+`<button class="gearlink" data-note-done="1">Done</button>`
-      :perm?`<div class="xperm"><div class="top"><span>Permanent note</span>${locked?"":`<button class="gearlink" data-note-open="${pk}" aria-label="Edit permanent note for ${name}">Edit</button>`}</div>${esc(perm)}</div>`:"")
-    +(L?`<div class="xprev"><span>Last note · ${nice(L.date,{month:"short",day:"numeric"})}</span>${esc(L.t)}</div>`:"")
+      :perm?`<div class="xperm xfold${noteExp.has("p-"+id)?" open":""}" data-fold="p-${id}" role="button" tabindex="0" aria-expanded="${noteExp.has("p-"+id)}"><div class="top"><span><i class="chev">▸</i>Permanent note</span>${locked?"":`<button class="gearlink" data-note-open="${pk}" aria-label="Edit permanent note for ${name}">Edit</button>`}</div><div class="xbody">${esc(perm)}</div></div>`:"")
+    +(L?`<div class="xprev xfold${noteExp.has("l-"+id)?" open":""}" data-fold="l-${id}" role="button" tabindex="0" aria-expanded="${noteExp.has("l-"+id)}"><span><i class="chev">▸</i>Last note · ${nice(L.date,{month:"short",day:"numeric"})}</span><div class="xbody">${esc(L.t)}</div></div>`:"")
     +(showD?box(dk,"day",day||"",`Note for ${when}`,"How it felt, what to change…"):"")
     +(adds?`<div class="xadd">${adds}</div>`:"");
 }
 function noteHTML(item){return notesHTML(item.id,item.name,cur.notes&&cur.notes[item.id],lastNote(item.id,date),item.id)}
+/* Permanent and last notes fold to one line; tap one to read it all. Which ones you've opened is remembered per exercise. */
+const noteExp=new Set(ls.get("ll.noteExp",[]));
 function noteOpenClick(ev){
+  const f=ev.target.closest(".xfold");
+  if(f&&!ev.target.closest("button")){const k=f.dataset.fold,on=!noteExp.has(k);on?noteExp.add(k):noteExp.delete(k);ls.set("ll.noteExp",[...noteExp]);
+    f.classList.toggle("open",on);f.setAttribute("aria-expanded",on);return}
   if(ev.target.closest("button[data-note-done]")){noteOpen=null;render();return}   // the box's change event has already saved it
   const b=ev.target.closest("button[data-note-open]");if(!b)return;
   noteOpen=b.dataset.noteOpen;render();const t=document.querySelector(`textarea.xnote[data-n="${noteOpen}"]`);if(t)t.focus()}
@@ -1536,7 +1643,7 @@ $("eraseBtn").onclick=()=>{
   eraseArmed=false;
   sessions={};customNames={};bodyweight={};food={};myFoods=[];foodTarget={lo:2500,hi:3000};
   foodProfile={sex:null,age:null,ft:null,inch:null,wt:null,act:1.55,auto:false,goal:null};plan=null;savedPlans=[];gear={};exNotes={};cuesAdded={};addCues();
-  try{["ll.data","ll.apikey","ll.section","ll.mChain","ll.bwRange","ll.exRange","ll.fsRange","gl.statEx"].forEach(k=>localStorage.removeItem(k))}catch(e){}
+  try{["ll.data","ll.apikey","ll.section","ll.mChain","ll.bwRange","ll.exRange","ll.fsRange","ll.ovRange","ll.compact","gl.statEx"].forEach(k=>localStorage.removeItem(k))}catch(e){}
   rebuildPlan();persist();loadCur();$("eraseBtn").textContent="Erase all data";$("eraseNote").hidden=true;showView("setup");
 };
 function renderMacroSet(){const g=macroGoals(), pc=v=>Math.round(v*100);
@@ -1550,8 +1657,12 @@ function saveProt(){const n=id=>{const v=Math.round(Number($(id).value.trim()));
   foodProfile.pLo=a;foodProfile.pHi=b;persist();renderMacroSet()}
 $("mPLo").addEventListener("change",saveProt);$("mPHi").addEventListener("change",saveProt);
 $("mSplit").addEventListener("click",ev=>{const b=ev.target.closest("button[data-v]");if(!b)return;foodProfile.split=b.dataset.v;persist();renderMacroSet()});
+let compact=document.documentElement.classList.contains("compact");
+function renderDisplay(){$("dLayout").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",(b.dataset.v==="compact")===compact))}
+$("dLayout").addEventListener("click",ev=>{const b=ev.target.closest("button[data-v]");if(!b)return;
+  compact=b.dataset.v==="compact";document.documentElement.classList.toggle("compact",compact);ls.set("ll.compact",compact);renderDisplay()});
 function renderSettings(){
-  renderFoodSettings();renderMacroSet(); renderGoal(); renderPlanSum(); renderHealth();
+  renderDisplay();renderFoodSettings();renderMacroSet(); renderGoal(); renderPlanSum(); renderHealth();
   const v=window.__LIFTLOG_VERSION__;
   const pg=window.__LIFTLOG_PAGE__;
   $("aboutLine").textContent=v?`Lift Log ${v}${pg?` · page ${pg}`:""}`:"Lift Log · test site (saves in this browser)";
@@ -1584,6 +1695,7 @@ function kfmt(n){return n>=10000?(n/1000).toFixed(0)+"k":n>=1000?(n/1000).toFixe
 
 function renderStats(){
   ORDER=Object.keys(ITEMS);
+  renderOverview();
   renderBWStats();
   const ds=Object.keys(sessions).filter(d=>logged(sessions[d])).sort();
   $("statsEmpty").hidden=ds.length>0; $("statsBody").hidden=!ds.length;
@@ -2015,6 +2127,7 @@ function miniBars(label,unit,pts,band){
       <rect class="band" x="0" width="${w}" y="${y(band[1]).toFixed(1)}" height="${Math.max(.8,y(band[0])-y(band[1])).toFixed(1)}"/>${bars}</svg>
     <i class="pt" style="left:${xs[last]}%;top:${(lp.v==null?h:y(lp.v))/h*100}%"></i></div></div>`}
 function renderFoodStats(){
+  renderOverview();
   const all=loggedDays();
   $("fsEmpty").hidden=all.length>0; $("fsBody").hidden=!all.length; if(!all.length)return;
   const today=todayStr(), G=macroGoals(), {lo,hi}=foodTarget, inRange=d=>{const c=dayCal(d);return c>=lo&&c<=hi};
@@ -2063,6 +2176,81 @@ function renderFoodStats(){
   $("topFoods").innerHTML=top.map(f=>`<li><span>${esc(f.n)}</span><span><b>${f.count}×</b> <em>${n0(f.cal/f.count)} cal each</em></span></li>`).join("")
     ||`<li><em>Nothing logged in this range.</em></li>`;
 }
+// explainer notes on Progress fold to one line; tap to read the rest
+document.addEventListener("click",ev=>{const h=ev.target.closest&&ev.target.closest(".hfold");if(h)h.classList.toggle("open")});
+/* ---- overview ----
+   One card at the top of both Progress tabs. "Day": the picked day (today unless you tap another in the strip) — exercises
+   done of the ones planned, calories and protein against your targets, cardio, volume and body weight.
+   "Last 7 days": a dot for the workout (filled = trained, ring = missed a planned workout, faint = rest day) and one for
+   calories (magenta in range, yellow over, grey under, empty = nothing logged). "Overall": the last 30 days or all time.
+   A day is "on track" when you trained if a workout was planned (rest days count) and your calories landed in range. */
+let ovDay=null, ovRange=ls.get("ll.ovRange",30);
+function workoutOf(d){const s=sessions[d];return d===date&&cur?cur.day:s?s.day:defaultDay(d)}
+function plannedOn(d){const id=workoutOf(d);return !!(id&&(PLAN[id]||(sessions[d]&&sessions[d].label)))}
+// the day's exercises and how many are done, worked out the same way as the Today tab
+function dayDone(d){
+  const keep=[cur,date];
+  try{
+    if(d!==date||!cur){date=d;cur=sessions[d]?JSON.parse(JSON.stringify(sessions[d])):{date:d,day:defaultDay(d),entries:{}};cur.entries=cur.entries||{}}
+    const items=dayItems(), act=items.filter(i=>!isSkipped(i));
+    return {name:workoutName(cur.day,cur),total:act.length,done:act.filter(i=>isComplete(i,cur.entries[i.id])).length,s:cur};
+  }finally{[cur,date]=keep}}
+function calCls(d){if(!dayFood(d).length)return "";const c=dayCal(d),{lo,hi}=foodTarget;return c<lo?"under":c<=hi?"in":"over"}
+function onTrack(d){const s=sessions[d];return (!plannedOn(d)||(s&&gymDay(s)))&&calCls(d)==="in"}
+function ovBar(label,valHTML,pct,cls,band){
+  return `<div class="ovrow"><div class="ovtop"><span class="lab">${label}</span><span class="val ${cls}">${valHTML}</span></div>
+    <div class="calbar">${band?`<div class="band" style="left:${band[0]}%;width:${Math.max(2,band[1]-band[0]).toFixed(1)}%"></div>`:""}<div class="fill ${cls}" style="width:${Math.min(100,pct).toFixed(1)}%"></div></div></div>`}
+function renderOverview(){
+  const el=$(view==="fstats"?"ovF":"ovW"); if(!el)return;
+  const today=todayStr(); if(!ovDay||ovDay>today)ovDay=today;
+  const d=ovDay, sm=t=>`<small style="font-size:16px;color:var(--muted)">${t}</small>`;
+  // the day
+  const W=dayDone(d), s=sessions[d], planned=plannedOn(d), {lo,hi}=foodTarget, G=macroGoals();
+  const wRow=planned&&W.total?ovBar(`Workout · ${esc(W.name)}`,`<b>${W.done}</b>/${W.total} exercises${W.done===W.total?" ✓":""}`,W.done/W.total*100,W.done===W.total?"full":"")
+    :`<div class="ovrow"><div class="ovtop"><span class="lab">Workout</span><span class="val">${s&&gymDay(s)?"<b>Extra session</b>":"Rest day"}</span></div></div>`;
+  const eaten=dayCal(d), cmax=Math.max(hi*1.15,eaten,1), cp=v=>v/cmax*100, cc=!dayFood(d).length?"":eaten<lo?"":eaten<=hi?"up":"down";
+  const cRow=ovBar("Calories",dayFood(d).length?`<b>${n0(eaten)}</b> / ${n0(lo)}–${n0(hi)}`:`Nothing logged · target ${n0(lo)}–${n0(hi)}`,cp(eaten),cc,[cp(lo),cp(hi)]);
+  const pr=dayP(d), [plo,phi]=G.p, pmax=Math.max(phi*1.15,pr,1), pp=v=>v/pmax*100, pc=pr>=plo?"up":"";
+  const pRow=ovBar("Protein",`<b>${n0(pr)}</b> / ${plo===phi?n0(plo):`${n0(plo)}–${n0(phi)}`} g`,pp(pr),pc,[pp(plo),pp(phi)]);
+  const bw=bodyweight[d]!=null?{w:bodyweight[d],t:"weigh-in"}:(()=>{const b=bwBefore(d);return b?{w:b.w,t:"last weigh-in"}:null})();
+  const facts=fact(s?sessionMinutes(s)+" min":"0 min","cardio")+fact(s?kfmt(sessionVolume(s))+" lb":"—","volume")+fact(bw?r1(bw.w)+" lb":"—",bw?bw.t:"body weight");
+  // last 7 days
+  const strip=[];for(let i=6;i>=0;i--){const x=shift(today,-i),sx=sessions[x],tr=sx&&gymDay(sx),pl=plannedOn(x);
+    const w=tr?"on":pl&&x<today?"miss":pl?"":"rest", c=calCls(x);
+    strip.push(`<button data-ovday="${x}" aria-pressed="${x===d}" aria-label="${nice(x,{weekday:"long",month:"short",day:"numeric"})}: ${tr?"trained":pl?(x<today?"missed workout":"workout planned"):"rest day"}, ${c==="in"?"calories in range":c==="over"?"calories over":c==="under"?"calories under":"no food logged"}">
+      <span>${x===today?"Today":nice(x,{weekday:"short"})}</span><b>${parse(x).getDate()}</b><div class="dots"><i class="w ${w}"></i><i class="c ${c}"></i></div></button>`)}
+  // overall
+  const firsts=[Object.keys(sessions).filter(x=>logged(sessions[x])).sort()[0],loggedDays()[0],Object.keys(bodyweight).sort()[0]].filter(Boolean).sort();
+  const start=firsts[0]||today, from=ovRange?(shift(today,-ovRange+1)>start?shift(today,-ovRange+1):start):start;
+  const days=[];for(let x=from;x<=today;x=shift(x,1))days.push(x);
+  const trained=days.filter(x=>sessions[x]&&gymDay(sessions[x])).length, plannedN=days.filter(plannedOn).length;
+  const fd=days.filter(x=>dayFood(x).length), avgC=fd.length?fd.reduce((a,x)=>a+dayCal(x),0)/fd.length:null, avgP=fd.length?fd.reduce((a,x)=>a+dayP(x),0)/fd.length:null;
+  const inR=fd.filter(x=>calCls(x)==="in").length;
+  const counted=days.filter(x=>x<today||onTrack(x)), ok=counted.filter(onTrack).length;
+  const wins=Object.keys(bodyweight).filter(x=>x>=from&&x<=today).sort();
+  const ch=wins.length>1?r1(bodyweight[wins[wins.length-1]]-bodyweight[wins[0]]):null, gl=goalLeft();
+  const cardio=days.reduce((a,x)=>a+(sessions[x]?sessionMinutes(sessions[x]):0),0);
+  const tiles=[
+    ["Workouts",String(trained),plannedN?`of ${plannedN} planned`:"no workouts planned"],
+    ["Days on track",`${ok}${sm("/"+counted.length)}`,"trained as planned + calories in range"],
+    ["Weight change",ch==null?"—":`${ch>0?"+":""}${ch}${sm(" lb")}`,gl!=null?(gl>0?`${gl} lb to goal`:"At your goal ✓"):wins.length?`${wins.length} weigh-in${wins.length>1?"s":""}`:"No weigh-ins"],
+    ["Avg calories",avgC==null?"—":n0(avgC),fd.length?`${inR}/${fd.length} days in range`:"Nothing logged"],
+    ["Avg protein",avgP==null?"—":`${n0(avgP)}${sm(" g")}`,`Goal ${n0(G.p[0])}–${n0(G.p[1])} g`],
+    ["Cardio",`${n0(cardio)}${sm(" min")}`,`${days.length} day${days.length>1?"s":""} · since ${nice(from,{month:"short",day:"numeric"})}`]
+  ].map(([k,v,t])=>`<div class="tile"><div class="k">${k}</div><div class="v">${v}</div><div class="s">${t}</div></div>`).join("");
+  el.innerHTML=`<div class="bwhead"><h3>Overview</h3></div>
+    <h3 class="sub">${d===today?"Today":nice(d,{weekday:"long",month:"short",day:"numeric"})}</h3>
+    ${wRow}${cRow}${pRow}<div class="facts">${facts}</div>
+    <h3 class="sub">Last 7 days</h3>
+    <div class="ovdays">${strip.join("")}</div>
+    <div class="note hfold">Left dot: workout (filled = trained, ring = missed, faint = rest day). Right dot: calories (magenta in range, yellow over, grey under). Tap a day to see it above.</div>
+    <div class="bwhead"><h3 class="sub" style="margin:0">Overall</h3>
+      <div class="chips" role="group" aria-label="Overall range"><button data-ovr="30" aria-pressed="${ovRange===30}">30 days</button><button data-ovr="0" aria-pressed="${ovRange===0}">All time</button></div></div>
+    <div class="tiles">${tiles}</div>`;
+}
+["ovW","ovF"].forEach(id=>$(id).addEventListener("click",ev=>{
+  const b=ev.target.closest("button[data-ovday]");if(b){ovDay=b.dataset.ovday;renderOverview();return}
+  const r=ev.target.closest("button[data-ovr]");if(r){ovRange=+r.dataset.ovr;ls.set("ll.ovRange",ovRange);renderOverview()}}));
 $("fsRange").addEventListener("click",ev=>{const b=ev.target.closest("button[data-r]");if(!b)return;
   fsDays=+b.dataset.r;ls.set("ll.fsRange",fsDays);renderFoodStats()});
 $("macSparks").addEventListener("pointermove",ev=>{if(ev.buttons||ev.pointerType==="mouse")sparkAt(ev)});
