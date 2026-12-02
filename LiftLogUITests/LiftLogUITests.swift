@@ -133,7 +133,11 @@ final class LiftLogUITests: XCTestCase {
         sleep(1)
         shot(app, "5-finished")
 
-        control(reopened, "Progress").tap()
+        // Progress is its own tab in the app's bottom bar now (Workout | Food | Progress)
+        let progressTab = app.tabBars.buttons["Progress"]
+        XCTAssertTrue(progressTab.waitForExistence(timeout: 10), "The Progress tab wasn't in the tab bar")
+        progressTab.tap()
+        XCTAssertTrue(reopened.staticTexts["Overview"].waitForExistence(timeout: 10), "Progress didn't open")
         sleep(1)
         shot(app, "6-progress")
     }

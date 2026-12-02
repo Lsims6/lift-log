@@ -1,6 +1,6 @@
 import UIKit
 
-/// The app's frame: Apple's own tab bar (Liquid Glass on iOS 26) with Workout and Food, around the one web page.
+/// The app's frame: Apple's own tab bar (Liquid Glass on iOS 26) with Workout, Food and Progress, around the one web page.
 /// The page is a single WKWebView; each tab is an empty screen that the page moves into when its tab is picked,
 /// and the page shows that section. When the page changes section itself (or is on the first-run setup, which
 /// has no tabs), it tells the shell with a "chrome" message so the tab bar follows along.
@@ -25,6 +25,7 @@ final class AppShell: UITabBarController, UITabBarControllerDelegate {
     private lazy var pages = [
         TabPage(section: "workout", title: "Workout", symbol: "dumbbell.fill"),
         TabPage(section: "food", title: "Food", symbol: "fork.knife"),
+        TabPage(section: "progress", title: "Progress", symbol: "chart.bar.fill"),
     ]
 
     override func viewDidLoad() {
@@ -37,7 +38,8 @@ final class AppShell: UITabBarController, UITabBarControllerDelegate {
             tabBarMinimizeBehavior = .onScrollDown   // the glass bar shrinks while scrolling down the page
         }
         web.shell = self
-        let start = UserDefaults.standard.string(forKey: "shell.section") == "food" ? 1 : 0
+        let saved = UserDefaults.standard.string(forKey: "shell.section")
+        let start = pages.firstIndex(where: { $0.section == saved }) ?? 0
         selectedIndex = start
         host(in: pages[start])
     }

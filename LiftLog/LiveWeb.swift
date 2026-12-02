@@ -16,7 +16,7 @@ enum LiveWeb {
     /// What this app can do for the page. Pages declare the oldest app they work with in
     /// <meta name="liftlog-min-native">; bump both together when the page needs something new from here.
     /// 2: live updates, the native tab bar.
-    static let NATIVE_API = 2
+    static let NATIVE_API = 3
     static let site = URL(string: "https://lsims6.github.io/lift-log/")!
 
     /// UI tests always use the page built into the app.
