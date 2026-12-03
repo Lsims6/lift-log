@@ -1,0 +1,958 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test -project LiftLog.xcodeproj -scheme LiftLog -destination id=C231B9E7-0AAD-424B-AE62-E5FDB90E8C57 -derivedDataPath build/sim -resultBundlePath build/TestResults.xcresult CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+Writing result bundle at path:
+	/Users/runner/work/lift-log/lift-log/build/TestResults.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:C231B9E7-0AAD-424B-AE62-E5FDB90E8C57, OS:26.5, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:C231B9E7-0AAD-424B-AE62-E5FDB90E8C57, OS:26.5, name:iPhone 17 }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'LiftLogUITests' in project 'LiftLog'
+        ➜ Explicit dependency on target 'LiftLog' in project 'LiftLog'
+    Target 'LiftLog' in project 'LiftLog' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/lift-log/lift-log/LiftLog/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: 9aadafa42e747d78dd89070b74be5e1b
+Build description path: /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/XCBuildData/9aadafa42e747d78dd89070b74be5e1b.xcbuilddata
+CreateBuildDirectory /Users/runner/work/lift-log/lift-log/build/sim/Build/Products
+    cd /Users/runner/work/lift-log/lift-log/LiftLog.xcodeproj
+    builtin-create-build-directory /Users/runner/work/lift-log/lift-log/build/sim/Build/Products
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/work/lift-log/lift-log/build/sim/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/lift-log/lift-log/LiftLog.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/work/lift-log/lift-log/build/sim/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex
+    cd /Users/runner/work/lift-log/lift-log/LiftLog.xcodeproj
+    builtin-create-build-directory /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog-c81a2b36567c26bb4b5b4e00adbcf31a-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/lift-log/lift-log/LiftLog.xcodeproj
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog-c81a2b36567c26bb4b5b4e00adbcf31a-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/lift-log/lift-log/LiftLog.xcodeproj
+    builtin-create-build-directory /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/lift-log/lift-log/LiftLog.xcodeproj
+    builtin-create-build-directory /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/lift-log/lift-log/LiftLog.xcodeproj
+    builtin-create-build-directory /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/lift-log/lift-log/LiftLog.xcodeproj
+    builtin-create-build-directory /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/ProductTypeInfoPlistAdditions.plist (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/ProductTypeInfoPlistAdditions.plist
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/empty-LiftLogUITests.plist (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/empty-LiftLogUITests.plist
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests_const_extract_protocols.json (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.SwiftFileList (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.SwiftConstValuesFileList (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.LinkFileList (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests-OutputFileMap.json (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests.hmap (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests.hmap
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests.DependencyStaticMetadataFileList (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests.DependencyMetadataFileList (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-project-headers.hmap (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-own-target-headers.hmap (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-generated-files.hmap (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-all-target-headers.hmap (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-all-non-framework-target-headers.hmap (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog_const_extract_protocols.json (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.SwiftFileList (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.SwiftConstValuesFileList (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.LinkFileList (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog-OutputFileMap.json (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog.hmap (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog.hmap
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog.DependencyStaticMetadataFileList (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog.DependencyMetadataFileList (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-project-headers.hmap (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-own-target-headers.hmap (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-generated-files.hmap (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-all-target-headers.hmap (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-all-non-framework-target-headers.hmap (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-DebugDylibPath-normal-arm64.txt (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-DebugDylibInstallName-normal-arm64.txt (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    write-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-DebugDylibInstallName-normal-arm64.txt
+
+MkDir /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /bin/mkdir -p /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest
+
+MkDir /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /bin/mkdir -p /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app
+
+Ld /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/__preview.dylib normal (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -F/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -install_name @rpath/LiftLog.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog_dependency_info.dat -o /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/__preview.dylib
+
+MkDir /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_output/unthinned (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /bin/mkdir -p /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_output/thinned (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /bin/mkdir -p /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/lift-log/lift-log/LiftLog/Assets.xcassets (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/lift-log/lift-log/LiftLog/Assets.xcassets --compile /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator --bundle-identifier com.lsims6.liftlog --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/Web /Users/runner/work/lift-log/lift-log/LiftLog/Web (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/lift-log/lift-log/LiftLog/Web /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app
+
+CompileAssetCatalogVariant thinned /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app /Users/runner/work/lift-log/lift-log/LiftLog/Assets.xcassets (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/lift-log/lift-log/LiftLog/Assets.xcassets --compile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone18,3 --filter-for-device-os-version 26.5 --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver LiftLog normal arm64 com.apple.xcode.tools.swift.compiler (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name LiftLog -Onone @/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/lift-log/lift-log/build/sim/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -F /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/lift-log/lift-log/build/sim/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-generated-files.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-own-target-headers.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-project-headers.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog-Swift.h -working-directory /Users/runner/work/lift-log/lift-log -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/ptrauth-93XLEEYL4OJSS5AYDBN5DRTFO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_Builtin_stdarg-D36L7WZ7Q30WEZ544J4YYCW6W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_Builtin_stdbool-977J3XLQK3VPDAD1ECS58S2M6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/ptrcheck-7IA0E635Y2M7YF6L5K57HQ19G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_Builtin_float-AV750G1P5VZ1VVGHIJL0S8Q31.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_SwiftConcurrencyShims-9F5LAENQCRZ1ZGAY57OAJ1EHY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/SwiftShims-7BYL269CD6RDZK4EK83I05DBX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/DeveloperToolsSupport-96CC8447XO6N2NP6QVHU8TD4R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_Builtin_stddef-A0BULWPEVLR1VI9M62I3RUHF4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_AvailabilityInternal-6CHCJYQQK8KSXY75GSABB67A5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_DarwinFoundation1-723PV7DH77P6WWLVVAX9ENTYC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_DarwinFoundation2-23WCV4DV9UUF5IXQDYMYPW8Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_Builtin_limits-EQNQ19CE479J6GBRVZ5DGDHST.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_Builtin_tgmath-AN7UE6OK5YU4GD94FMX8CD9XM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/sys_types-CNY5ZUL3LM3P8CS0GSYATC4ZF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_Builtin_stdint-9E5BP2WVSF40NFRBBAI03RW6Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_Builtin_stdatomic-17EISHBLVDHEE680L8PTWIR9I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_Builtin_intrinsics-4EL7ST1QHZKR3YSJ7IN4UG8G6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_DarwinFoundation3-5ET9MRUIEKIRNJJVIQ0BF6Z7G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_Builtin_inttypes-E20UOXV1WQA45XT87GQULXXKK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Darwin-C4CCBYX073SRIKCBBI2GYTYQP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/simd-F5FYUXT2I05OG5PD1RHUYWKJ9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/MachO-E4KV2BNWPVUFIOLL7UW7C1F2I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/ObjectiveC-A2M9BEUEIMWDOPH3LOWYHRGWN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Spatial-AY4K2KI4P0V3L4FCHQ90YF6ZL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/os_object-DH5ISDYPLYT50EINEZ2EMGYJK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/os_workgroup-7ZCBAKHQ8XIE9N07RTUU3GB31.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Dispatch-2KFETN1TZDECHC5WR8HJ9HN3L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/XPC-BVGXQG7RAF2X8H81DSZAA0KQU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/dnssd-32WMQ0IYDJMXPVN6RZVA2SG4Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/CoreFoundation-86DUIV3ETZ3YCN4VO6HYVUBMO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/os-18ULBNAU9ZY3AK9LX0GBL5APG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/CFNetwork-DSU87UABNMER7Y9BX88TUBKV1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Security-ABQEC2TSO2PVRYFQER865AEMS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/CoreGraphics-550CGP0OGGRY31AY4REY9Z1HR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Foundation-6CO7XYC9LOWIU3F0YBJ6QRCLV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/ImageIO-ERLMVFX0XVL3342J0KDPHKABF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/CoreText-CAL3KYM5W3TAJ3YD66Z2AOX11.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/CoreTransferable-49K2EP4BDZIYN4D2NUFU0XU63.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Network-2C4XJLPER3DU9GYGD8SUSQP1P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/UIUtilities-WRC6QP1V1ZF6V38ZRAI7O6D3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/_LocationEssentials-9Y3JDDF4VNHNSZK7GQLOZQV8P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/FileProvider-2ES0EP7D1A3OKAWJSDPUZSB9O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/OpenGLES-AKOQWQG1JB2PMSCXV78A91ZS8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/IOSurface-8GJU963TWGW1OAYAK2QDHZVTZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/LocalAuthentication-EKTP5NRL7NPA2AOH7KKS6NQO8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Metal-9I4GJYDLOIA75I1OJGWIKDO78.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/DataDetection-82PVFIEA0Q30J8PFC1JD0DJ2U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/CoreData-6NWS1P2OIC82E2C88DW14DNRV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/UniformTypeIdentifiers-7T6EXPEWDMVPEKIS0F6SHWXVV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/CoreVideo-2GHVORZYIVCOUUX71F89BL9PQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/CoreLocation-BJPD5K7DAKT71CVFQTS2QUNLX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/HealthKit-5Z69M1FONYDJ0Q3N7Z9GCUVG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/CoreImage-5B2AUI1XA59R5T97D4E9Q3PLF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/QuartzCore-5JGFC7TOTZ6N8ODZS9I9ZEPA8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/OSLog-DPZLT8OLYMJTOVVCVVRJ26ESK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Accessibility-8TNVXQR90YRV14KBL45KLY1P8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/UserNotifications-93C7DTBI9U3ARE8OM56IFNUEU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/SwiftUICore-EVVP41N0VP52KI3RM248JDMNA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Symbols-60FIL2PEGY0R0DH2CIBBQF6S3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/UIKit-3NNN0RZLO3ZO8EZJ7G01Z34QH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/SwiftUI-6ZOJ8IK4ODGIMVQN6K935BDCO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/WebKit-7A1TB3X3RN2BAY90D8CXTD4ZR.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ LiftLog (in target 'LiftLog' from project 'LiftLog')
+
+EmitSwiftModule normal arm64 (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    
+
+SwiftCompile normal arm64 Compiling\ GeneratedAssetSymbols.swift /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'LiftLog' from project 'LiftLog')
+
+SwiftCompile normal arm64 /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    
+
+SwiftCompile normal arm64 Compiling\ LiftLogApp.swift,\ LiveWeb.swift /Users/runner/work/lift-log/lift-log/LiftLog/LiftLogApp.swift /Users/runner/work/lift-log/lift-log/LiftLog/LiveWeb.swift (in target 'LiftLog' from project 'LiftLog')
+
+SwiftCompile normal arm64 /Users/runner/work/lift-log/lift-log/LiftLog/LiftLogApp.swift (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    
+
+SwiftCompile normal arm64 /Users/runner/work/lift-log/lift-log/LiftLog/LiveWeb.swift (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for LiftLog (in target 'LiftLog' from project 'LiftLog')
+
+SwiftDriver\ Compilation\ Requirements LiftLog normal arm64 com.apple.xcode.tools.swift.compiler (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name LiftLog -Onone @/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/lift-log/lift-log/build/sim/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -F /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/lift-log/lift-log/build/sim/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-generated-files.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-own-target-headers.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-project-headers.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog-Swift.h -working-directory /Users/runner/work/lift-log/lift-log -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling LiftLogApp.swift, LiveWeb.swift (in target 'LiftLog' from project 'LiftLog')
+
+SwiftCompile normal arm64 Compiling\ AppShell.swift,\ HealthSync.swift /Users/runner/work/lift-log/lift-log/LiftLog/AppShell.swift /Users/runner/work/lift-log/lift-log/LiftLog/HealthSync.swift (in target 'LiftLog' from project 'LiftLog')
+
+SwiftCompile normal arm64 /Users/runner/work/lift-log/lift-log/LiftLog/AppShell.swift (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    
+
+SwiftCompile normal arm64 /Users/runner/work/lift-log/lift-log/LiftLog/HealthSync.swift (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    
+
+SwiftMergeGeneratedHeaders /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/LiftLog-Swift.h /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog-Swift.h (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog-Swift.h -o /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/LiftLog-Swift.h
+
+SwiftDriverJobDiscovery normal arm64 Compiling GeneratedAssetSymbols.swift (in target 'LiftLog' from project 'LiftLog')
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.swiftmodule (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.swiftmodule /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.swiftdoc (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.swiftdoc /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.abi.json (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.abi.json /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.swiftsourceinfo (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.swiftsourceinfo /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriver LiftLogUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name LiftLogUITests -Onone @/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/lift-log/lift-log/build/sim/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/lift-log/lift-log/build/sim/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-generated-files.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-project-headers.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests-Swift.h -working-directory /Users/runner/work/lift-log/lift-log -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-C80AC3PH9NSKCX3PC34VD5W6I.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling AppShell.swift, HealthSync.swift (in target 'LiftLog' from project 'LiftLog')
+
+SwiftDriver\ Compilation LiftLog normal arm64 com.apple.xcode.tools.swift.compiler (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name LiftLog -Onone @/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/lift-log/lift-log/build/sim/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -F /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/lift-log/lift-log/build/sim/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-generated-files.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-own-target-headers.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-project-headers.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog-Swift.h -working-directory /Users/runner/work/lift-log/lift-log -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/LiftLog.debug.dylib normal (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -F/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.LinkFileList -install_name @rpath/LiftLog.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.swiftmodule @/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/LiftLog.debug.dylib
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-7EP3SITM3C3A6FCPL66CIZUG7.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-19M9PCBA60OVA.swiftmodule
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-37X2TY6F9TFFI.swiftmodule
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ LiftLogUITests (in target 'LiftLogUITests' from project 'LiftLog')
+
+SwiftCompile normal arm64 /Users/runner/work/lift-log/lift-log/LiftLogUITests/LiftLogUITests.swift (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    
+
+SwiftCompile normal arm64 Compiling\ LiftLogUITests.swift /Users/runner/work/lift-log/lift-log/LiftLogUITests/LiftLogUITests.swift (in target 'LiftLogUITests' from project 'LiftLog')
+
+SwiftCompile normal arm64 /Users/runner/work/lift-log/lift-log/LiftLogUITests/LiftLogUITests.swift (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for LiftLogUITests (in target 'LiftLogUITests' from project 'LiftLog')
+
+SwiftDriver\ Compilation\ Requirements LiftLogUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name LiftLogUITests -Onone @/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/lift-log/lift-log/build/sim/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/lift-log/lift-log/build/sim/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-generated-files.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-project-headers.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests-Swift.h -working-directory /Users/runner/work/lift-log/lift-log -experimental-emit-module-separately -disable-cmo
+
+ConstructStubExecutorLinkFileList /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-ExecutorLinkFileList-normal-arm64.txt (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    construct-stub-executor-link-file-list /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/LiftLog.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'LiftLog' from project 'LiftLog')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/DerivedSources/LiftLogUITests-Swift.h /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests-Swift.h (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests-Swift.h -o /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/DerivedSources/LiftLogUITests-Swift.h
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.swiftmodule (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.swiftmodule /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.swiftdoc (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.swiftdoc /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.abi.json (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.abi.json /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.swiftsourceinfo (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.swiftsourceinfo /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+Ld /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/LiftLog normal (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -F/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/LiftLog.debug.dylib -o /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/LiftLog
+
+SwiftDriverJobDiscovery normal arm64 Compiling LiftLogUITests.swift (in target 'LiftLogUITests' from project 'LiftLog')
+
+SwiftDriver\ Compilation LiftLogUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name LiftLogUITests -Onone @/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/lift-log/lift-log/build/sim/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/lift-log/lift-log/build/sim/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/lift-log/lift-log/build/sim/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-generated-files.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-own-target-headers.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests-project-headers.hmap -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests-Swift.h -working-directory /Users/runner/work/lift-log/lift-log -experimental-emit-module-separately -disable-cmo
+
+LinkAssetCatalog /Users/runner/work/lift-log/lift-log/LiftLog/Assets.xcassets (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-linkAssetCatalog --thinned /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app --plist-output /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/AppIcon60x60@2x.png (in target 'LiftLog' from project 'LiftLog')
+note: Emplaced /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/Assets.car (in target 'LiftLog' from project 'LiftLog')
+note: Emplaced /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/AppIcon76x76@2x~ipad.png (in target 'LiftLog' from project 'LiftLog')
+
+ProcessInfoPlistFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/Info.plist /Users/runner/work/lift-log/lift-log/LiftLog/Info.plist (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-infoPlistUtility /Users/runner/work/lift-log/lift-log/LiftLog/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/assetcatalog_generated_info.plist -o /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/Info.plist
+
+ExtractAppIntentsMetadata (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.pzLU6q/Metal.xctoolchain --module-name LiftLog --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.lsims6.liftlog --output /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app --target-triple arm64-apple-ios16.0-simulator --binary-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/LiftLog --dependency-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog_dependency_info.dat --stringsdata-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.SwiftFileList --metadata-file-list /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/Objects-normal/arm64/LiftLog.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-03 00:41:37.404 appintentsmetadataprocessor[13801:44132] Starting appintentsmetadataprocessor export
+2026-12-03 00:41:37.443 appintentsmetadataprocessor[13801:44132] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/LiftLog.debug.dylib --scan-folder /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/Frameworks --scan-folder /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/PlugIns --scan-folder /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/SystemExtensions --scan-folder /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.pzLU6q/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/Info.plist --temp-dir-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/ssu --bundle-id com.lsims6.liftlog --product-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app --extracted-metadata-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/Metadata.appintents --metadata-file-list /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLog.build/LiftLog.DependencyMetadataFileList --source-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app/Info.plist --archive-ssu-assets
+2026-12-03 00:41:37.549 appintentsnltrainingprocessor[13883:44300] Parsing options for appintentsnltrainingprocessor
+2026-12-03 00:41:37.550 appintentsnltrainingprocessor[13883:44300] Starting AppIntents SSU YAML Generation
+2026-12-03 00:41:37.555 appintentsnltrainingprocessor[13883:44300] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-RegisterExecutionPolicyException /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app
+
+Validate /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-validationUtility /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app (in target 'LiftLog' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /usr/bin/touch -c /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLog.app
+
+ProcessInfoPlistFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/Info.plist /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/empty-LiftLogUITests.plist (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-infoPlistUtility /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/empty-LiftLogUITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/Info.plist
+
+Ld /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/LiftLogUITests normal (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -bundle -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.swiftmodule @/Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -o /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/LiftLogUITests
+
+CopySwiftLibs /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/LiftLogUITests --scan-folder /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/Frameworks --scan-folder /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/PlugIns --scan-folder /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/SystemExtensions --scan-folder /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.pzLU6q/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.pzLU6q/Metal.xctoolchain --module-name LiftLogUITests --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.lsims6.liftlog.uitests --output /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest --target-triple arm64-apple-ios16.0-simulator --binary-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/LiftLogUITests --dependency-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests_dependency_info.dat --stringsdata-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.SwiftFileList --metadata-file-list /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/Objects-normal/arm64/LiftLogUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-03 00:41:39.187 appintentsmetadataprocessor[14029:44623] Starting appintentsmetadataprocessor export
+2026-12-03 00:41:39.192 appintentsmetadataprocessor[14029:44623] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/Info.plist --temp-dir-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/ssu --bundle-id com.lsims6.liftlog.uitests --product-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest --extracted-metadata-path /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/Metadata.appintents --metadata-file-list /Users/runner/work/lift-log/lift-log/build/sim/Build/Intermediates.noindex/LiftLog.build/Debug-iphonesimulator/LiftLogUITests.build/LiftLogUITests.DependencyMetadataFileList --source-file /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/Info.plist --archive-ssu-assets
+2026-12-03 00:41:39.242 appintentsnltrainingprocessor[14036:44635] Parsing options for appintentsnltrainingprocessor
+2026-12-03 00:41:39.243 appintentsnltrainingprocessor[14036:44635] Starting AppIntents SSU YAML Generation
+2026-12-03 00:41:39.243 appintentsnltrainingprocessor[14036:44635] No AppShortcuts found - Skipping.
+
+MkDir /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /bin/mkdir -p /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app
+
+CopyPlistFile /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Info.plist /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME LiftLogUITests-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER com.lsims6.liftlog.uitests.xctrunner --macro-expansion TESTPRODUCTNAME LiftLogUITests --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER com.lsims6.liftlog.uitests --copy-value UIDeviceFamily /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest/Info.plist --outdir /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app -- /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+CopyAndPreserveArchs /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/LiftLogUITests-Runner (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/LiftLogUITests-Runner -extract arm64
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PkgInfo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks
+
+Copy /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/Frameworks
+
+RegisterExecutionPolicyException /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    builtin-RegisterExecutionPolicyException /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest
+
+Touch /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest (in target 'LiftLogUITests' from project 'LiftLog')
+    cd /Users/runner/work/lift-log/lift-log
+    /usr/bin/touch -c /Users/runner/work/lift-log/lift-log/build/sim/Build/Products/Debug-iphonesimulator/LiftLogUITests-Runner.app/PlugIns/LiftLogUITests.xctest
+
+2026-12-03 00:42:19.016117+0000 LiftLogUITests-Runner[14717:46597] [Default] Running tests...
+objc[14717]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10996c310) and /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10850c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-03 00:42:30.111.
+Test Suite 'LiftLogUITests.xctest' started at 2026-12-03 00:42:30.113.
+Test Suite 'LiftLogUITests' started at 2026-12-03 00:42:30.113.
+Test Case '-[LiftLogUITests.LiftLogUITests testLoggedSetSurvivesRelaunch]' started.
+    t =     0.00s Start Test at 2026-12-03 00:42:30.115
+    t =     3.69s Set Up
+    t =     3.70s Open com.lsims6.liftlog
+    t =     3.70s     Launch com.lsims6.liftlog
+2026-12-03 00:42:34.677 xcodebuild[10552:36160] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-03 00:42:34.677 xcodebuild[10552:36160] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    27.08s         Setting up automation session
+    t =    29.65s         Wait for com.lsims6.liftlog to idle
+    t =    34.26s Waiting 30.0s for WebView (First Match) to exist
+    t =    35.32s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =    35.33s         Checking existence of `WebView (First Match)`
+    t =    35.51s Waiting 30.0s for Any (First Match) to exist
+    t =    36.55s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    36.55s         Checking existence of `Any (First Match)`
+    t =    39.98s Find the Target Application 'com.lsims6.liftlog'
+    t =    40.44s Added attachment named '0-setup'
+    t =    40.45s Tap Any (First Match)
+    t =    40.45s     Wait for com.lsims6.liftlog to idle
+    t =    40.45s     Find the Any (First Match)
+    t =    40.54s     Check for interrupting elements affecting "Plan: 5-day split" Switch
+    t =    40.71s     Synthesize event
+    t =    41.23s     Wait for com.lsims6.liftlog to idle
+    t =    41.97s Waiting 5.0s for Any (First Match) to exist
+    t =    43.07s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    43.07s         Checking existence of `Any (First Match)`
+    t =    44.67s Checking existence of `Any (First Match)`
+    t =    45.17s Find the Target Application 'com.lsims6.liftlog'
+    t =    45.22s Checking existence of `Any (First Match)`
+    t =    45.46s Find the Any (First Match)
+    t =    45.70s Checking existence of `"Use 5-day split" Button`
+    t =    45.82s Find the "Use 5-day split" Button
+    t =    45.92s Swipe up Target Application 'com.lsims6.liftlog'
+    t =    45.92s     Wait for com.lsims6.liftlog to idle
+    t =    45.93s     Find the Target Application 'com.lsims6.liftlog'
+    t =    45.97s     Check for interrupting elements affecting "Lift Log" Application
+    t =    46.00s     Synthesize event
+    t =    46.45s     Wait for com.lsims6.liftlog to idle
+    t =    47.07s Checking existence of `"Use 5-day split" Button`
+    t =    47.18s Find the "Use 5-day split" Button
+    t =    47.35s Find the "Use 5-day split" Button
+    t =    47.53s Tap "Use 5-day split" Button
+    t =    47.53s     Wait for com.lsims6.liftlog to idle
+    t =    47.54s     Find the "Use 5-day split" Button
+    t =    47.67s     Check for interrupting elements affecting "Use 5-day split" Button
+    t =    47.76s     Synthesize event
+    t =    48.26s     Wait for com.lsims6.liftlog to idle
+    t =    48.32s Waiting 30.0s for Any (First Match) to exist
+    t =    49.34s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    49.34s         Checking existence of `Any (First Match)`
+    t =    50.39s Checking existence of `Any (First Match)`
+    t =    50.83s Tap Any (First Match)
+    t =    50.83s     Wait for com.lsims6.liftlog to idle
+    t =    50.83s     Find the Any (First Match)
+    t =    51.09s     Check for interrupting elements affecting "Monday, Nov 30" Switch
+    t =    51.26s     Synthesize event
+    t =    51.65s     Wait for com.lsims6.liftlog to idle
+    t =    51.69s Waiting 3.0s for Any (First Match) to exist
+    t =    52.76s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    52.77s         Checking existence of `Any (First Match)`
+    t =    53.21s Checking existence of `Any (First Match)`
+    t =    53.51s Checking existence of `Any (First Match)`
+    t =    53.68s Checking existence of `Any (First Match)`
+    t =    53.85s Checking existence of `Any (First Match)`
+    t =    54.10s Waiting 15.0s for Any (First Match) to exist
+    t =    55.15s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    55.16s         Checking existence of `Any (First Match)`
+    t =    55.41s Checking existence of `Any (First Match)`
+    t =    55.60s Find the Target Application 'com.lsims6.liftlog'
+    t =    56.02s Added attachment named '1-monday'
+    t =    56.02s Find the Target Application 'com.lsims6.liftlog'
+    t =    56.11s Checking existence of `Any (First Match)`
+    t =    56.28s Find the Any (First Match)
+    t =    56.58s Find the "Log cardio before workout" Switch
+    t =    56.84s Find the "Log cardio before workout" Switch
+    t =    57.04s Find the Target Application 'com.lsims6.liftlog'
+    t =    57.16s Checking existence of `"Log cardio before workout" Switch`
+    t =    57.41s Find the "Log cardio before workout" Switch
+    t =    57.63s Swipe up Target Application 'com.lsims6.liftlog'
+    t =    57.63s     Wait for com.lsims6.liftlog to idle
+    t =    57.63s     Find the Target Application 'com.lsims6.liftlog'
+    t =    57.72s     Check for interrupting elements affecting "Lift Log" Application
+    t =    57.83s     Synthesize event
+    t =    58.32s     Wait for com.lsims6.liftlog to idle
+    t =    60.67s Checking existence of `"Log cardio before workout" Switch`
+    t =    61.26s Find the "Log cardio before workout" Switch
+    t =    61.56s Checking existence of `"Log cardio before workout" Switch`
+    t =    61.81s Find the "Log cardio before workout" Switch
+    t =    62.02s Press Target Application 'com.lsims6.liftlog'[0.50, 0.40] for 0.1 seconds, then drag to Target Application 'com.lsims6.liftlog'[0.50, 0.60] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    62.02s     Wait for com.lsims6.liftlog to idle
+    t =    62.02s     Find the Target Application 'com.lsims6.liftlog'
+    t =    62.11s     Check for interrupting elements affecting "Lift Log" Application
+    t =    62.21s     Synthesize event
+    t =    62.23s         Find the Target Application 'com.lsims6.liftlog'
+    t =    62.30s         Find the Target Application 'com.lsims6.liftlog'
+    t =    62.38s         Find the Target Application 'com.lsims6.liftlog'
+    t =    62.47s         Find the Target Application 'com.lsims6.liftlog'
+    t =    62.64s         Find the Target Application 'com.lsims6.liftlog'
+    t =    66.84s     Wait for com.lsims6.liftlog to idle
+    t =    68.46s Checking existence of `"Log cardio before workout" Switch`
+    t =    68.68s Find the "Log cardio before workout" Switch
+    t =    68.83s Find the "Log cardio before workout" Switch
+    t =    68.98s Find the "Log cardio before workout" Switch
+    t =    69.16s Find the Target Application 'com.lsims6.liftlog'
+    t =    69.27s Tap "Log cardio before workout" Switch
+    t =    69.27s     Wait for com.lsims6.liftlog to idle
+    t =    69.28s     Find the "Log cardio before workout" Switch
+    t =    69.44s     Check for interrupting elements affecting "Log cardio before workout" Switch
+    t =    69.53s     Synthesize event
+    t =    72.20s     Wait for com.lsims6.liftlog to idle
+    t =    73.22s Waiting 15.0s for Any (First Match) to exist
+    t =    74.24s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    74.24s         Checking existence of `Any (First Match)`
+    t =    77.82s Find the Target Application 'com.lsims6.liftlog'
+    t =    77.94s Checking existence of `Any (First Match)`
+    t =    78.15s Find the Any (First Match)
+    t =    78.40s Find the "Set 1 done" Switch
+    t =    78.60s Find the "Set 1 done" Switch
+    t =    78.86s Find the Target Application 'com.lsims6.liftlog'
+    t =    78.97s Checking existence of `"Set 1 done" Switch`
+    t =    79.18s Find the "Set 1 done" Switch
+    t =    79.38s Swipe up Target Application 'com.lsims6.liftlog'
+    t =    79.38s     Wait for com.lsims6.liftlog to idle
+    t =    79.40s     Find the Target Application 'com.lsims6.liftlog'
+    t =    79.48s     Check for interrupting elements affecting "Lift Log" Application
+    t =    79.61s     Synthesize event
+    t =    80.16s     Wait for com.lsims6.liftlog to idle
+    t =    82.40s Checking existence of `"Set 1 done" Switch`
+    t =    82.85s Find the "Set 1 done" Switch
+    t =    83.11s Find the "Set 1 done" Switch
+    t =    83.34s Checking existence of `"Set 1 done" Switch`
+    t =    83.55s Find the "Set 1 done" Switch
+    t =    83.76s Press Target Application 'com.lsims6.liftlog'[0.50, 0.40] for 0.1 seconds, then drag to Target Application 'com.lsims6.liftlog'[0.50, 0.60] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =    83.76s     Wait for com.lsims6.liftlog to idle
+    t =    83.77s     Find the Target Application 'com.lsims6.liftlog'
+    t =    83.86s     Check for interrupting elements affecting "Lift Log" Application
+    t =    84.03s     Synthesize event
+    t =    84.05s         Find the Target Application 'com.lsims6.liftlog'
+    t =    84.15s         Find the Target Application 'com.lsims6.liftlog'
+    t =    84.23s         Find the Target Application 'com.lsims6.liftlog'
+    t =    84.32s         Find the Target Application 'com.lsims6.liftlog'
+    t =    84.43s         Find the Target Application 'com.lsims6.liftlog'
+    t =    85.15s     Wait for com.lsims6.liftlog to idle
+    t =    86.80s Checking existence of `"Set 1 done" Switch`
+    t =    87.44s Find the "Set 1 done" Switch
+    t =    87.75s Find the "Set 1 done" Switch
+    t =    88.04s Find the "Set 1 done" Switch
+    t =    88.20s Find the Target Application 'com.lsims6.liftlog'
+    t =    88.26s Tap "Set 1 done" Switch
+    t =    88.26s     Wait for com.lsims6.liftlog to idle
+    t =    88.27s     Find the "Set 1 done" Switch
+    t =    88.42s     Check for interrupting elements affecting "Set 1 done" Switch
+    t =    88.54s     Synthesize event
+    t =    88.89s     Wait for com.lsims6.liftlog to idle
+    t =    89.93s Find the Target Application 'com.lsims6.liftlog'
+    t =    90.30s Added attachment named '2-set-logged'
+    t =    90.31s Tap Any (First Match)
+    t =    90.31s     Wait for com.lsims6.liftlog to idle
+    t =    90.31s     Find the Any (First Match)
+    t =    90.68s     Check for interrupting elements affecting "History" Switch
+    t =    90.87s     Synthesize event
+    t =    91.20s     Wait for com.lsims6.liftlog to idle
+    t =    91.86s Waiting 10.0s for "Hack squats" StaticText to exist
+    t =    92.88s     Checking `Expect predicate `existsNoRetry == 1` for object "Hack squats" StaticText`
+    t =    92.88s         Checking existence of `"Hack squats" StaticText`
+    t =    92.99s Find the Target Application 'com.lsims6.liftlog'
+    t =    93.25s Added attachment named '3-history'
+    t =    93.25s Terminate com.lsims6.liftlog:15811
+    t =    94.26s Open com.lsims6.liftlog
+    t =    94.26s     Launch com.lsims6.liftlog
+2026-12-03 00:44:04.779 xcodebuild[10552:36160] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-03 00:44:04.780 xcodebuild[10552:36160] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    98.59s         Setting up automation session
+    t =   103.51s         Wait for com.lsims6.liftlog to idle
+    t =   106.16s Waiting 30.0s for WebView (First Match) to exist
+    t =   107.21s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   107.21s         Checking existence of `WebView (First Match)`
+    t =   107.70s Waiting 30.0s for Any (First Match) to exist
+    t =   108.74s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   108.75s         Checking existence of `Any (First Match)`
+    t =   109.26s Tap Any (First Match)
+    t =   109.26s     Wait for com.lsims6.liftlog to idle
+    t =   109.26s     Find the Any (First Match)
+    t =   109.60s     Check for interrupting elements affecting "History" Switch
+    t =   109.77s     Synthesize event
+    t =   110.10s     Wait for com.lsims6.liftlog to idle
+    t =   110.56s Waiting 10.0s for "Hack squats" StaticText to exist
+    t =   111.61s     Checking `Expect predicate `existsNoRetry == 1` for object "Hack squats" StaticText`
+    t =   111.61s         Checking existence of `"Hack squats" StaticText`
+    t =   112.00s Waiting 10.0s for "Cardio before · Stair climber" StaticText to exist
+    t =   113.03s     Checking `Expect predicate `existsNoRetry == 1` for object "Cardio before · Stair climber" StaticText`
+    t =   113.03s         Checking existence of `"Cardio before · Stair climber" StaticText`
+    t =   113.08s Find the Target Application 'com.lsims6.liftlog'
+    t =   113.26s Added attachment named '4-history-after-reopen'
+    t =   113.26s Tap Any (First Match)
+    t =   113.26s     Wait for com.lsims6.liftlog to idle
+    t =   113.26s     Find the Any (First Match)
+    t =   113.32s     Check for interrupting elements affecting "Today" Switch
+    t =   113.37s     Synthesize event
+    t =   113.66s     Wait for com.lsims6.liftlog to idle
+    t =   114.28s Waiting 10.0s for Any (First Match) to exist
+    t =   115.31s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   115.31s         Checking existence of `Any (First Match)`
+    t =   115.48s Tap Any (First Match)
+    t =   115.48s     Wait for com.lsims6.liftlog to idle
+    t =   115.49s     Find the Any (First Match)
+    t =   115.63s     Check for interrupting elements affecting "Monday, Nov 30" Switch
+    t =   115.71s     Synthesize event
+    t =   116.01s     Wait for com.lsims6.liftlog to idle
+    t =   116.02s Find the Target Application 'com.lsims6.liftlog'
+    t =   116.17s Checking existence of `Any (First Match)`
+    t =   116.37s Find the Any (First Match)
+    t =   116.67s Checking existence of `"Finish workout & lock" Button`
+    t =   116.88s Find the "Finish workout & lock" Button
+    t =   117.08s Swipe up Target Application 'com.lsims6.liftlog'
+    t =   117.08s     Wait for com.lsims6.liftlog to idle
+    t =   117.12s     Find the Target Application 'com.lsims6.liftlog'
+    t =   117.20s     Check for interrupting elements affecting "Lift Log" Application
+    t =   117.27s     Synthesize event
+    t =   117.74s     Wait for com.lsims6.liftlog to idle
+    t =   119.90s Checking existence of `"Finish workout & lock" Button`
+    t =   120.12s Find the "Finish workout & lock" Button
+    t =   120.30s Checking existence of `"Finish workout & lock" Button`
+    t =   120.46s Find the "Finish workout & lock" Button
+    t =   120.59s Swipe up Target Application 'com.lsims6.liftlog'
+    t =   120.59s     Wait for com.lsims6.liftlog to idle
+    t =   120.60s     Find the Target Application 'com.lsims6.liftlog'
+    t =   120.66s     Check for interrupting elements affecting "Lift Log" Application
+    t =   120.73s     Synthesize event
+    t =   121.17s     Wait for com.lsims6.liftlog to idle
+    t =   123.28s Checking existence of `"Finish workout & lock" Button`
+    t =   124.04s Find the "Finish workout & lock" Button
+    t =   124.40s Checking existence of `"Finish workout & lock" Button`
+    t =   124.59s Find the "Finish workout & lock" Button
+    t =   124.84s Swipe up Target Application 'com.lsims6.liftlog'
+    t =   124.84s     Wait for com.lsims6.liftlog to idle
+    t =   124.85s     Find the Target Application 'com.lsims6.liftlog'
+    t =   124.98s     Check for interrupting elements affecting "Lift Log" Application
+    t =   125.07s     Synthesize event
+    t =   125.52s     Wait for com.lsims6.liftlog to idle
+    t =   127.65s Checking existence of `"Finish workout & lock" Button`
+    t =   128.11s Find the "Finish workout & lock" Button
+    t =   128.52s Checking existence of `"Finish workout & lock" Button`
+    t =   128.86s Find the "Finish workout & lock" Button
+    t =   129.31s Swipe up Target Application 'com.lsims6.liftlog'
+    t =   129.31s     Wait for com.lsims6.liftlog to idle
+    t =   129.31s     Find the Target Application 'com.lsims6.liftlog'
+    t =   129.62s     Check for interrupting elements affecting "Lift Log" Application
+    t =   129.77s     Synthesize event
+    t =   130.25s     Wait for com.lsims6.liftlog to idle
+    t =   131.35s Checking existence of `"Finish workout & lock" Button`
+    t =   131.83s Find the "Finish workout & lock" Button
+    t =   132.52s Find the "Finish workout & lock" Button
+    t =   132.82s Find the "Finish workout & lock" Button
+    t =   133.10s Find the Target Application 'com.lsims6.liftlog'
+    t =   133.20s Tap "Finish workout & lock" Button
+    t =   133.20s     Wait for com.lsims6.liftlog to idle
+    t =   133.20s     Find the "Finish workout & lock" Button
+    t =   133.44s     Check for interrupting elements affecting "Finish workout & lock" Button
+    t =   133.58s     Synthesize event
+    t =   133.90s     Wait for com.lsims6.liftlog to idle
+    t =   133.91s Waiting 10.0s for Any (First Match) to exist
+    t =   134.93s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   134.93s         Checking existence of `Any (First Match)`
+    t =   136.13s Find the Target Application 'com.lsims6.liftlog'
+    t =   136.41s Added attachment named '5-finished'
+    t =   136.41s Waiting 10.0s for "Progress" Button to exist
+    t =   137.42s     Checking `Expect predicate `existsNoRetry == 1` for object "Progress" Button`
+    t =   137.42s         Checking existence of `"Progress" Button`
+    t =   137.56s         Capturing element debug description
+    t =   138.41s     Checking `Expect predicate `existsNoRetry == 1` for object "Progress" Button`
+    t =   138.41s         Checking existence of `"Progress" Button`
+    t =   138.54s         Capturing element debug description
+    t =   139.46s     Checking `Expect predicate `existsNoRetry == 1` for object "Progress" Button`
+    t =   139.47s         Checking existence of `"Progress" Button`
+    t =   139.58s         Capturing element debug description
+    t =   140.41s     Checking `Expect predicate `existsNoRetry == 1` for object "Progress" Button`
+    t =   140.41s         Checking existence of `"Progress" Button`
+    t =   140.49s         Capturing element debug description
+    t =   141.45s     Checking `Expect predicate `existsNoRetry == 1` for object "Progress" Button`
+    t =   141.45s         Checking existence of `"Progress" Button`
+    t =   141.55s         Capturing element debug description
+    t =   142.41s     Checking `Expect predicate `existsNoRetry == 1` for object "Progress" Button`
+    t =   142.41s         Checking existence of `"Progress" Button`
+    t =   142.51s         Capturing element debug description
+    t =   143.41s     Checking `Expect predicate `existsNoRetry == 1` for object "Progress" Button`
+    t =   143.42s         Checking existence of `"Progress" Button`
+    t =   143.56s         Capturing element debug description
+    t =   144.48s     Checking `Expect predicate `existsNoRetry == 1` for object "Progress" Button`
+    t =   144.48s         Checking existence of `"Progress" Button`
+    t =   144.55s         Capturing element debug description
+    t =   145.41s     Checking `Expect predicate `existsNoRetry == 1` for object "Progress" Button`
+    t =   145.41s         Checking existence of `"Progress" Button`
+    t =   145.53s         Capturing element debug description
+    t =   146.42s     Checking `Expect predicate `existsNoRetry == 1` for object "Progress" Button`
+    t =   146.42s         Checking existence of `"Progress" Button`
+    t =   146.47s         Capturing element debug description
+    t =   146.48s     Checking existence of `"Progress" Button`
+    t =   146.53s Collecting debug information to assist test failure triage
+    t =   146.53s     Requesting snapshot of accessibility hierarchy for app with pid 18481
+/Users/runner/work/lift-log/lift-log/LiftLogUITests/LiftLogUITests.swift:138: error: -[LiftLogUITests.LiftLogUITests testLoggedSetSurvivesRelaunch] : XCTAssertTrue failed - The Progress tab wasn't in the tab bar
+    t =   151.26s Tear Down
+Test Case '-[LiftLogUITests.LiftLogUITests testLoggedSetSurvivesRelaunch]' failed (151.808 seconds).
+Test Suite 'LiftLogUITests' failed at 2026-12-03 00:45:01.924.
+	 Executed 1 test, with 1 failure (0 unexpected) in 151.808 (151.810) seconds
+Test Suite 'LiftLogUITests.xctest' failed at 2026-12-03 00:45:01.925.
+	 Executed 1 test, with 1 failure (0 unexpected) in 151.808 (151.812) seconds
+Test Suite 'All tests' failed at 2026-12-03 00:45:01.926.
+	 Executed 1 test, with 1 failure (0 unexpected) in 151.808 (151.815) seconds
+2026-12-03 00:45:40.862 xcodebuild[10552:36160] [MT] IDETestOperationsObserverDebug: 241.060 elapsed -- Testing started completed.
+2026-12-03 00:45:40.863 xcodebuild[10552:36160] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-03 00:45:40.863 xcodebuild[10552:36160] [MT] IDETestOperationsObserverDebug: 241.060 sec, +241.060 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/lift-log/lift-log/build/TestResults.xcresult
+
+Failing tests:
+	LiftLogUITests.testLoggedSetSurvivesRelaunch()
+
+** TEST FAILED **
+
+Testing started
