@@ -158,6 +158,10 @@ h1{font-family:var(--display);font-weight:700;font-size:30px;letter-spacing:.01e
 .xlab{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;font-weight:600;color:var(--muted)}
 .xlab textarea{display:block;margin-top:3px;text-transform:none;letter-spacing:normal;font-weight:400}
 .xadd{display:flex;flex-wrap:wrap;gap:4px 16px}
+.swl{animation:swl .22s ease-out}.swr{animation:swr .22s ease-out}
+@keyframes swl{from{opacity:.4;transform:translateX(28px)}to{opacity:1;transform:none}}
+@keyframes swr{from{opacity:.4;transform:translateX(-28px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.swl,.swr{animation:none}}
 .xfold{cursor:pointer}
 .xfold .chev{font-style:normal;display:inline-block;width:12px;transition:transform .15s}
 .xfold.open .chev{transform:rotate(90deg)}
@@ -1623,6 +1627,25 @@ function showView(v){
   $("gearBtn").setAttribute("aria-pressed",OVERLAY.has(v));
   if(NATIVE)try{window.webkit.messageHandlers.liftlog.postMessage({type:"chrome",section,tabs:!firstRun})}catch(e){}   // the app's tab bar follows along
   rerender(); window.scrollTo(0,0);}
+/* Swipe left/right anywhere to move through every tab in order, crossing into the next section at the ends:
+   Workout Today → History → Food Today → History → Progress Workout → Food. Not on Settings, and not when the swipe
+   starts on something that drags sideways itself (charts, chip rows, text boxes, sliders). */
+const SWIPE_ORDER=Object.values(SECTIONS).flatMap(x=>x.tabs.map(t=>t[0]));
+let swipe=null;
+document.addEventListener("touchstart",ev=>{
+  swipe=null; if(ev.touches.length!==1||OVERLAY.has(view)||!plan)return;
+  const t=ev.touches[0], el=ev.target;
+  if(el.closest&&el.closest("input,textarea,select,svg,.spark,.chart,.chips,.daybar,.ovdays,.updbar"))return;
+  if(t.clientX<16||t.clientX>innerWidth-16)return;   // leave the screen edges to iOS
+  swipe={x:t.clientX,y:t.clientY,t:Date.now()}},{passive:true});
+document.addEventListener("touchmove",ev=>{if(!swipe)return;const t=ev.touches[0];
+  if(Math.abs(t.clientY-swipe.y)>Math.abs(t.clientX-swipe.x)&&Math.abs(t.clientY-swipe.y)>12)swipe=null},{passive:true});   // scrolling, not swiping
+document.addEventListener("touchend",ev=>{if(!swipe)return;const t=ev.changedTouches[0],dx=t.clientX-swipe.x,dy=t.clientY-swipe.y,ms=Date.now()-swipe.t;swipe=null;
+  if(Math.abs(dx)<70||Math.abs(dy)>Math.abs(dx)*0.5||ms>700)return;
+  if(window.getSelection&&String(window.getSelection()).length)return;
+  const i=SWIPE_ORDER.indexOf(view), n=i+(dx<0?1:-1); if(i<0||n<0||n>=SWIPE_ORDER.length)return;
+  showView(SWIPE_ORDER[n]);
+  const sec=$(VIEWS[view]);sec.classList.remove("swl","swr");void sec.offsetWidth;sec.classList.add(dx<0?"swl":"swr");},{passive:true});
 // the app's own tab bar (Workout | Food) calls this; again = tapped the tab you're already on
 window.__nativeSection=o=>{const sec=o&&o.section;if(!SECTIONS[sec])return;
   showView(o.again&&sec===section&&!OVERLAY.has(view)?SECTIONS[sec].tabs[0][0]:lastTab[sec])};
