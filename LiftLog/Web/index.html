@@ -890,7 +890,7 @@ function split5(withWeights){const w=n=>withWeights?{w:n}:{};return {
   tue:{label:"Back & Biceps",items:[it("rows",2,w(90)),it("pulldown",2,w(95)),it("backext",2,{w:0}),it("lowbackmachine"),it("ezbar",2,w(40)),it("machinecurl")]},
   wed:{label:"Chest, Shoulders & Tris",items:[it("bench",2,w(80)),it("shoulder",2,w(95)),it("latraise",2,w(17.5)),it("pushdown",2,w(75))]},
   thu:{label:"Cardio + Abs",items:[it("treadmill"),it("bike"),it("rower"),it("hangcrunch",2,{w:0,hint:"optional"}),it("wcrunch",2,{hint:"optional"})]},
-  fri:{label:"Legs, Push & Pull",items:[it("hipthrust",2,{hint:"start light, add weight as you learn it"}),it("hamcurl",2,w(170)),it("legext",2,{hint:"max"}),it("calf",2,w(230)),it("pecdeck"),it("machinelat"),it("ropepush"),it("revpecdeck"),it("kelso"),it("straightpd")]}}}
+  fri:{label:"Legs, Push & Pull",items:[it("abductor"),it("adductor"),it("legext",2,{hint:"max"}),it("pecdeck"),it("machinelat"),it("ropepush"),it("revpecdeck"),it("kelso"),it("straightpd")]}}}
 const TEMPLATES={
   split5:{name:"5-day split",about:"Legs · Back & biceps · Chest, shoulders & tris · Cardio & abs · Legs, push & pull",
     make:()=>({workouts:split5(false),order:["mon","tue","wed","thu","fri"],schedule:{mon:"mon",tue:"tue",wed:"wed",thu:"thu",fri:"fri",sat:null,sun:null}})},
